@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site do Braian Queiroz Gola | Jogos</title>
+    <meta name="description" content="Site do Braian Queiroz Gola. Jogos, galeria e apresentação em verde com detalhes em branco.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Iconify -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased">
+
+    <!-- Sticky Nav -->
+    <header class="fixed top-4 left-1/2 -translate-x-1/2 w-full max-w-[1100px] z-50 px-4">
+        <nav class="nav-pill rounded-full px-6 py-4 flex items-center justify-between">
+            <!-- Left: Links (Hidden on Mobile) -->
+            <div class="hidden md:flex items-center gap-6">
+                <a href="#jogos" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors">Jogos</a>
+                <a href="#galeria" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors">Galeria</a>
+                <a href="#sobre" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors">Sobre</a>
+                <a href="#video-final" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors">Vídeo</a>
+            </div>
+
+            <!-- Center: Logo -->
+            <div class="md:absolute md:left-1/2 md:-translate-x-1/2">
+                <a href="#" class="font-serif italic text-xl whitespace-nowrap">Braian Queiroz Gola</a>
+            </div>
+
+            <!-- Right: Actions -->
+            <div class="flex items-center gap-4 md:gap-6">
+                <a href="games/urban-runner/index.html" target="_blank" rel="noopener noreferrer" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors hidden md:block">Urban Runner</a>
+                <a href="games/seilaaaaaaa/seilaaa.html" target="_blank" rel="noopener noreferrer" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors hidden md:block">Site</a>
+
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" type="button" class="flex items-center gap-2 caps-tracked text-xs border dynamic-border rounded-full px-3 py-1.5 hover:bg-[var(--text-main)] hover:text-[var(--bg-main)] transition-all group">
+                    <span id="theme-label">Verde</span>
+                    <iconify-icon icon="solar:gamepad-linear" class="text-base group-hover:rotate-90 transition-transform duration-500"></iconify-icon>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section: Hero -->
+        <section class="h-screen p-4 flex flex-col relative">
+            <div class="relative w-full h-full rounded-3xl overflow-hidden bg-[#0A2216] border border-white/25">
+                <!-- Background Visual -->
+                <img src="assets/hero-bg.svg" alt="Site do Braian Queiroz Gola" class="absolute inset-0 w-full h-full object-cover img-placeholder scale-105">
+
+                <!-- Overlay -->
+                <div class="absolute inset-0 bg-[#061A10]/35"></div>
+
+                <!-- Content -->
+                <div class="absolute bottom-10 left-6 md:bottom-20 md:left-16 z-10 max-w-4xl fade-up">
+                    <p class="caps-tracked text-xs text-white/80 mb-6 flex flex-wrap items-center gap-2">
+                        Site Oficial <span class="text-[8px]">▸</span> Verde &amp; Branco <span class="text-[8px]">▸</span> Jogos
+                    </p>
+                    <h1 class="font-serif text-6xl md:text-8xl lg:text-9xl text-white leading-none mb-6">
+                        Site do Braian<br>Queiroz Gola.
+                    </h1>
+                    <p class="text-base md:text-lg text-white/85 max-w-md font-sans mb-10 leading-relaxed">
+                        Espaço oficial com os jogos criados por Braian Queiroz Gola, em um visual verde com detalhes em branco.
+                    </p>
+                    <a href="#jogos" class="inline-flex items-center gap-3 caps-tracked text-xs px-8 py-4 rounded-full border border-white/50 text-white hover:bg-white hover:text-[#0B2619] transition-all">
+                        Ver os jogos <iconify-icon icon="solar:arrow-right-linear" class="text-base"></iconify-icon>
+                    </a>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-75 scroll-indicator">
+                    <div class="w-px h-10 bg-white/60"></div>
+                    <div class="w-1.5 h-1.5 rounded-full bg-white"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Portfolio Games (Quadrados) -->
+        <section id="jogos" class="pt-[120px] md:pt-[200px] px-6 max-w-[1080px] mx-auto">
+            <div class="text-center mb-24 fade-up">
+                <p class="caps-tracked text-xs text-muted mb-6">01 ▸ Jogos</p>
+                <h2 class="font-serif text-5xl md:text-7xl mb-6">Jogos em quadrado.</h2>
+                <p class="text-base text-muted max-w-xl mx-auto">Clique nos quadrados abaixo para abrir e jogar diretamente.</p>
+            </div>
+
+            <!-- Quadrado 1: Urban Runner (do Urban-Runner-main.zip, sem mostrar o link) -->
+            <div class="mb-40 relative fade-up">
+                <p class="caps-tracked text-xs text-muted mb-6 text-center">Jogo 01 ▸ Destaque</p>
+
+                <div class="relative w-full max-w-[540px] mx-auto aspect-square border-2 border-white overflow-visible group">
+                    <a href="games/urban-runner/index.html" target="_blank" rel="noopener noreferrer" aria-label="Jogar Urban Runner" class="block relative w-full h-full overflow-hidden bg-[#0E3320]">
+                        <img src="assets/urban-runner.svg" alt="Jogo Urban Runner" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+                        <div class="absolute inset-0 bg-[#061A10]/30 group-hover:bg-[#061A10]/15 transition-colors"></div>
+
+                        <!-- Square Inner Content (sem URL visível) -->
+                        <div class="absolute inset-0 p-6 sm:p-10 flex flex-col items-center justify-center text-center z-10">
+                            <div class="w-20 h-20 rounded-full bg-white/15 backdrop-blur-md border border-white flex items-center justify-center text-white group-hover:scale-110 transition-transform mb-6">
+                                <iconify-icon icon="solar:play-linear" class="text-3xl ml-1"></iconify-icon>
+                            </div>
+                            <span class="caps-tracked text-[10px] text-white border border-white/70 px-5 py-2 bg-[#0B2619]/75">
+                                Jogar Urban Runner
+                            </span>
+                        </div>
+                    </a>
+
+                    <!-- Floating Thumbs -->
+                    <img src="assets/gallery-1.svg" class="absolute -bottom-6 -left-6 w-32 h-32 md:w-44 md:h-44 object-cover border-2 border-white shadow-2xl -rotate-6 z-20 hidden md:block" alt="Prévia Urban Runner">
+                    <img src="assets/gallery-5.svg" class="absolute -top-6 -right-6 w-32 h-32 md:w-44 md:h-44 object-cover border-2 border-white shadow-2xl rotate-3 z-20 hidden md:block" alt="Prévia Urban Runner">
+                </div>
+
+                <div class="text-center mt-12">
+                    <h3 class="font-serif text-4xl md:text-5xl mb-8">Urban Runner</h3>
+                    <a href="games/urban-runner/index.html" target="_blank" rel="noopener noreferrer" class="btn-outline rounded-full px-8 py-3 caps-tracked text-xs inline-flex items-center gap-2">
+                        Jogar agora <iconify-icon icon="solar:arrow-right-linear" class="text-base"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quadrado 2 (De baixo): Site (do seilaaaaaaa-main, sem mostrar o link) -->
+            <div class="mb-40 relative fade-up">
+                <p class="caps-tracked text-xs text-muted mb-6 text-center">02 ▸ Site</p>
+
+                <div class="relative w-full max-w-[540px] mx-auto aspect-square border-2 border-white overflow-visible group">
+                    <a href="games/seilaaaaaaa/seilaaa.html" target="_blank" rel="noopener noreferrer" aria-label="Abrir Site" class="block relative w-full h-full overflow-hidden bg-[#0E3320]">
+                        <img src="assets/seilaaaaaaa.svg" alt="Site" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy">
+                        <div class="absolute inset-0 bg-[#061A10]/30 group-hover:bg-[#061A10]/15 transition-colors"></div>
+
+                        <!-- Square Inner Content (sem URL visível) -->
+                        <div class="absolute inset-0 p-6 sm:p-10 flex flex-col items-center justify-center text-center z-10">
+                            <div class="w-20 h-20 rounded-full bg-white/15 backdrop-blur-md border border-white flex items-center justify-center text-white group-hover:scale-110 transition-transform mb-6">
+                                <iconify-icon icon="solar:play-linear" class="text-3xl ml-1"></iconify-icon>
+                            </div>
+                            <span class="caps-tracked text-[10px] text-white border border-white/70 px-5 py-2 bg-[#0B2619]/75">
+                                Abrir Site
+                            </span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="text-center mt-12">
+                    <h3 class="font-serif text-4xl md:text-5xl mb-8">Site</h3>
+                    <a href="games/seilaaaaaaa/seilaaa.html" target="_blank" rel="noopener noreferrer" class="btn-outline rounded-full px-8 py-3 caps-tracked text-xs inline-flex items-center gap-2">
+                        Abrir site <iconify-icon icon="solar:arrow-right-linear" class="text-base"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+
+            <!-- CTA Load More -->
+            <div class="text-center pb-20 fade-up">
+                <a href="#video-final" class="caps-tracked text-xs text-muted hover:text-[var(--text-main)] transition-colors inline-flex items-center gap-2 border-b dynamic-border pb-1">
+                    Ir para o vídeo no final <iconify-icon icon="solar:refresh-linear"></iconify-icon>
+                </a>
+            </div>
+        </section>
+
+        <!-- Section: Gallery Mosaic -->
+        <section id="galeria" class="pt-[120px] pb-[120px] px-4 md:px-8">
+            <div class="text-center mb-16 fade-up">
+                <p class="caps-tracked text-xs text-muted mb-6">02 ▸ Galeria</p>
+                <h2 class="font-serif text-5xl md:text-7xl mb-10">Cada fase. Eternizada.</h2>
+
+                <!-- Filters -->
+                <div class="flex flex-wrap justify-center gap-3" id="gallery-filters">
+                    <button type="button" data-filter="all" class="filter-btn nav-pill rounded-full px-5 py-2 caps-tracked text-[10px] text-[var(--text-main)]">Tudo</button>
+                    <button type="button" data-filter="urban" class="filter-btn border dynamic-border rounded-full px-5 py-2 caps-tracked text-[10px] text-muted hover:text-[var(--text-main)] transition-colors">Urban Runner</button>
+                    <button type="button" data-filter="seila" class="filter-btn border dynamic-border rounded-full px-5 py-2 caps-tracked text-[10px] text-muted hover:text-[var(--text-main)] transition-colors">Site</button>
+                    <button type="button" data-filter="visual" class="filter-btn border dynamic-border rounded-full px-5 py-2 caps-tracked text-[10px] text-muted hover:text-[var(--text-main)] transition-colors">Verde &amp; Branco</button>
+                </div>
+            </div>
+
+            <!-- Mosaic Grid -->
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4 max-w-[1400px] mx-auto fade-up" id="mosaic-grid">
+                <div data-category="urban" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-1.svg" alt="Visual Urban Runner" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+                <div data-category="urban" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-2.svg" alt="Poster Urban Runner" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+                <div data-category="seila" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-3.svg" alt="Poster seilaaaaaaa" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+                <div data-category="visual" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-4.svg" alt="Identidade Verde e Branco" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+                <div data-category="urban" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-5.svg" alt="Cena Urban Runner" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+                <div data-category="seila" class="mosaic-item break-inside-avoid rounded-3xl overflow-hidden border dynamic-border cursor-pointer group">
+                    <img src="assets/gallery-6.svg" alt="Arte Braian Queiroz Gola" class="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: About (Image as Glyph) -->
+        <section id="sobre" class="pt-[160px] pb-[160px] px-6 max-w-[800px] mx-auto text-center">
+            <div class="fade-up">
+                <p class="caps-tracked text-xs text-muted mb-6">03 ▸ Por trás dos jogos</p>
+                <h2 class="font-serif text-5xl md:text-7xl mb-12">Braian Queiroz Gola</h2>
+
+                <p class="font-serif italic text-2xl md:text-3xl leading-loose md:leading-loose text-[var(--text-main)] mb-16">
+                    "Aqui ficam reunidos os projetos do Braian <span class="img-glyph glyph-1"></span> com visual em verde e detalhes em branco <span class="img-glyph glyph-2"></span> prontos para jogar."
+                </p>
+
+                <div class="w-full max-w-[400px] aspect-[4/5] mx-auto rounded-3xl overflow-hidden border dynamic-border mb-12">
+                    <img src="assets/creator.svg" alt="Braian Queiroz Gola" class="w-full h-full object-cover" loading="lazy">
+                </div>
+
+                <a href="https://github.com/braiangola680" target="_blank" rel="noopener noreferrer" class="btn-outline rounded-full px-8 py-3 caps-tracked text-xs inline-flex items-center gap-2 mb-20">
+                    Ver perfil do criador <iconify-icon icon="solar:arrow-right-linear" class="text-base"></iconify-icon>
+                </a>
+
+                <!-- Signature -->
+                <div class="border-t dynamic-border pt-8 max-w-xs mx-auto">
+                    <p class="caps-tracked text-[10px] text-muted mb-2">Braian Queiroz Gola ▸ Jogos</p>
+                    <p class="font-serif italic text-sm text-muted">Verde com detalhes em branco.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Recognition List (Minimal, sem URLs visíveis) -->
+        <section class="py-20 px-6 max-w-[1000px] mx-auto fade-up">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b dynamic-border gap-4">
+                <span class="font-serif text-xl md:text-2xl text-[var(--text-main)]">Site do Braian Queiroz Gola</span>
+                <span class="caps-tracked text-[10px] text-muted">Verde • Detalhes Brancos</span>
+            </div>
+            <a href="games/urban-runner/index.html" target="_blank" rel="noopener noreferrer" class="flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b dynamic-border gap-4 hover:opacity-80 transition-opacity">
+                <span class="font-serif text-xl md:text-2xl text-[var(--text-main)]">Urban Runner</span>
+                <span class="caps-tracked text-[10px] text-muted">Jogar agora →</span>
+            </a>
+            <a href="games/seilaaaaaaa/seilaaa.html" target="_blank" rel="noopener noreferrer" class="flex flex-col md:flex-row justify-between items-start md:items-center py-6 border-b dynamic-border gap-4 hover:opacity-80 transition-opacity">
+                <span class="font-serif text-xl md:text-2xl text-[var(--text-main)]">Site</span>
+                <span class="caps-tracked text-[10px] text-muted">Abrir site →</span>
+            </a>
+        </section>
+
+        <!-- Section 04: Vídeo no Final do Site (Começo: Imagem 1 -> Meio: Vídeo -> Fim: Imagem 2) -->
+        <section id="video-final" class="py-[120px] md:py-[150px] px-4 md:px-8 border-t dynamic-border">
+            <div class="max-w-[1080px] mx-auto fade-up">
+                <div class="text-center mb-16">
+                    <p class="caps-tracked text-xs text-muted mb-6">04 ▸ Encerramento</p>
+                    <h2 class="font-serif text-5xl md:text-7xl mb-6">Apresentação do Estádio.</h2>
+                    <p class="text-base text-muted max-w-xl mx-auto">Sequência completa do começo ao fim, fechando o site do Braian Queiroz Gola.</p>
+                </div>
+
+                <!-- Unified Video Sequence Player -->
+                <div class="rounded-3xl border-2 border-white/75 bg-[#071A10] overflow-hidden shadow-2xl">
+                    <!-- Viewport 16:9 -->
+                    <div class="relative w-full aspect-video bg-black overflow-hidden" id="seq-player">
+                        <!-- Começo (Primeira imagem) -->
+                        <img id="seq-img-start" src="assets/media/estadio-inicio.jpg" alt="Começo da apresentação do estádio" class="seq-layer seq-kenburns absolute inset-0 w-full h-full object-cover opacity-100">
+
+                        <!-- Meio (Vídeo) -->
+                        <video id="seq-video" src="assets/media/estadio-meio.mp4" class="seq-layer absolute inset-0 w-full h-full object-cover opacity-0" muted playsinline preload="auto"></video>
+
+                        <!-- Fim (Última imagem) -->
+                        <img id="seq-img-end" src="assets/media/estadio-fim.jpg" alt="Fim da apresentação do estádio" class="seq-layer seq-kenburns absolute inset-0 w-full h-full object-cover opacity-0">
+
+                        <!-- Subtle Bottom Gradient -->
+                        <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/75 to-transparent pointer-events-none z-10"></div>
+
+                        <!-- Top Stage Indicator -->
+                        <div class="absolute top-4 left-4 z-20 flex items-center gap-2 bg-[#0B2619]/80 backdrop-blur-md border border-white/40 rounded-full px-4 py-1.5">
+                            <span id="seq-dot" class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                            <span id="seq-stage-label" class="caps-tracked text-[10px] text-white">Começo</span>
+                        </div>
+                    </div>
+
+                    <!-- Unified Controls Bar -->
+                    <div class="p-5 md:px-8 md:py-6 bg-[#0B2619] border-t border-white/20 text-white space-y-4">
+                        <!-- 3-Stage Timeline -->
+                        <div class="grid grid-cols-12 gap-2 items-center">
+                            <button type="button" data-stage="start" class="col-span-3 text-left group cursor-pointer" title="Ir para o Começo">
+                                <div class="h-1.5 w-full bg-white/20 rounded-full overflow-hidden mb-1.5">
+                                    <div id="bar-start" class="h-full bg-white w-0 transition-[width] duration-100"></div>
+                                </div>
+                                <span class="caps-tracked text-[9px] text-white/70 group-hover:text-white">Começo</span>
+                            </button>
+
+                            <button type="button" data-stage="middle" class="col-span-6 text-left group cursor-pointer" title="Ir para o Meio (Vídeo)">
+                                <div class="h-1.5 w-full bg-white/20 rounded-full overflow-hidden mb-1.5">
+                                    <div id="bar-middle" class="h-full bg-white w-0 transition-[width] duration-100"></div>
+                                </div>
+                                <span class="caps-tracked text-[9px] text-white/70 group-hover:text-white">Meio (Vídeo)</span>
+                            </button>
+
+                            <button type="button" data-stage="end" class="col-span-3 text-left group cursor-pointer" title="Ir para o Fim">
+                                <div class="h-1.5 w-full bg-white/20 rounded-full overflow-hidden mb-1.5">
+                                    <div id="bar-end" class="h-full bg-white w-0 transition-[width] duration-100"></div>
+                                </div>
+                                <span class="caps-tracked text-[9px] text-white/70 group-hover:text-white">Fim</span>
+                            </button>
+                        </div>
+
+                        <!-- Buttons Row -->
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-1">
+                            <div class="flex items-center gap-3">
+                                <button id="seq-play-btn" type="button" class="inline-flex items-center gap-2 rounded-full bg-white text-[#0B2619] px-5 py-2 caps-tracked text-[10px] font-semibold hover:bg-white/90 transition-colors">
+                                    <span id="seq-play-text">Pausar</span>
+                                </button>
+                                <button id="seq-restart-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-white/40 text-white px-4 py-2 caps-tracked text-[10px] hover:bg-white hover:text-[#0B2619] transition-colors">
+                                    Recomeçar
+                                </button>
+                                <button id="seq-mute-btn" type="button" class="inline-flex items-center gap-2 rounded-full border border-white/40 text-white px-4 py-2 caps-tracked text-[10px] hover:bg-white hover:text-[#0B2619] transition-colors">
+                                    Som: Mudo
+                                </button>
+                            </div>
+
+                            <span id="seq-time-label" class="caps-tracked text-[10px] text-white/75">00:00 / 00:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#071A10] text-white py-20 px-6 border-t border-white/15 transition-none">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 mb-20">
+
+            <!-- Col 1 -->
+            <div>
+                <h4 class="font-serif italic text-3xl mb-4">Braian Queiroz Gola</h4>
+                <p class="text-sm text-white/70 max-w-xs font-sans leading-relaxed">Site oficial com o jogo Urban Runner e o Site, feito em verde com detalhes em branco.</p>
+            </div>
+
+            <!-- Col 2 -->
+            <div class="flex flex-col gap-4">
+                <a href="#jogos" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Jogos</a>
+                <a href="#galeria" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Galeria</a>
+                <a href="#sobre" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Sobre</a>
+                <a href="#video-final" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Vídeo</a>
+            </div>
+
+            <!-- Col 3 -->
+            <div class="flex flex-col gap-4">
+                <a href="games/urban-runner/index.html" target="_blank" rel="noopener noreferrer" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Jogar Urban Runner ↗</a>
+                <a href="games/seilaaaaaaa/seilaaa.html" target="_blank" rel="noopener noreferrer" class="caps-tracked text-[10px] text-white/70 hover:text-white w-fit">Abrir Site ↗</a>
+                <p class="caps-tracked text-[10px] text-white/50 mt-4">Braian Queiroz Gola • Verde &amp; Branco</p>
+            </div>
+
+        </div>
+
+        <!-- Bottom Line -->
+        <div class="max-w-[1200px] mx-auto border-t border-white/15 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="caps-tracked text-[9px] text-white/55">© 2026 Site do Braian Queiroz Gola</p>
+            <a href="#jogos" class="caps-tracked text-[9px] text-white/55 hover:text-white">Voltar aos jogos</a>
+        </div>
+    </footer>
+
+    <!-- Fixed Mobile CTA -->
+    <a href="#jogos" aria-label="Ir para jogos" class="fixed bottom-6 right-6 w-14 h-14 bg-[#153F29] border border-white/50 rounded-full flex items-center justify-center text-white shadow-2xl md:hidden z-50">
+        <iconify-icon icon="solar:gamepad-linear" class="text-2xl"></iconify-icon>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
